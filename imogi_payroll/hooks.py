@@ -218,6 +218,10 @@ doc_events = {
         "validate": "imogi_payroll.override.employee.validate",
         "on_update": "imogi_payroll.override.employee.on_update",
     },
+    # HR (bukan System Manager) mengelola akun karyawan dengan batasan (user_admin.py)
+    "User": {
+        "validate": "imogi_payroll.user_admin.validate_user",
+    },
     "Salary Structure": {
         # Sinkronisasi tabel employer dijalankan di before_validate, BUKAN
         # validate. validate milik HRMS berjalan LEBIH DULU daripada hook
