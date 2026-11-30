@@ -146,6 +146,8 @@ after_migrate = [
     "imogi_payroll.payroll.payroll_entry_summary.backfill_departemen_karyawan",
     "imogi_payroll.payroll.payroll_entry_summary.backfill_cabang_karyawan",
     "imogi_payroll.setup.payroll_sidebar.ensure_payroll_sidebar_items",
+    # menu User di bawah Employee pada sidebar HR Setup (setup/hr_setup_sidebar.py)
+    "imogi_payroll.setup.hr_setup_sidebar.ensure_hr_setup_user_link",
 ]
 
 # Desk Notifications
