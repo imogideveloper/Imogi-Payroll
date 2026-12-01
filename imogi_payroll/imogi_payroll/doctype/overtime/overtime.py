@@ -57,6 +57,12 @@ class Overtime(Document):
 
 	def _detect_day_type(self) -> str:
 		try:
+			from imogi_payroll.attendance.work_pattern import flexible_day_type, is_flexible
+
+			# Mekanik libur fleksibel (6 hari/minggu): Minggu = hari kerja, hari ke-7 masuk = Offday
+			if is_flexible(self.employee):
+				return flexible_day_type(self.employee, self.overtime_date)
+
 			from hrms.utils.holiday_list import get_holiday_list_for_employee
 
 			hl = get_holiday_list_for_employee(self.employee, raise_exception=False, as_on=self.overtime_date)

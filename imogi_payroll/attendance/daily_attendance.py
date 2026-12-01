@@ -59,7 +59,14 @@ def process_yesterday_attendance(for_date=None):
         fields=["name", "employee_name", "company", "date_of_joining", "relieving_date"]
     )
 
+    # Libur fleksibel (mekanik, 6 hari/minggu): hari liburnya bebas, jadi tidak di-Absent-kan per hari
+    from imogi_payroll.attendance.work_pattern import flexible_employees
+
+    flexible = flexible_employees()
+
     for emp in employees:
+        if emp.name in flexible:
+            continue
         # Bukan hari kerja karyawan ini: belum masuk atau sudah keluar
         if emp.date_of_joining and getdate(emp.date_of_joining) > yesterday:
             continue

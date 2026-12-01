@@ -440,6 +440,7 @@ fixtures = [
                 "Employee-jkk_risk_level",
                 "Employee-ump_region",
                 "Employee-wajib_absen_sebelum_masuk",
+                "Employee-libur_fleksibel",
                 "Employee-id_section",
                 "Employee-ktp_no",
                 "Employee-npwp_no",
