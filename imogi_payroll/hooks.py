@@ -150,6 +150,8 @@ after_migrate = [
     "imogi_payroll.setup.payroll_sidebar.ensure_payroll_sidebar_items",
     # menu User di bawah Employee pada sidebar HR Setup (setup/hr_setup_sidebar.py)
     "imogi_payroll.setup.hr_setup_sidebar.ensure_hr_setup_user_link",
+    # menu "Overtime List" (DocType Overtime) di grup Overtime sidebar Shift & Attendance
+    "imogi_payroll.setup.attendance_sidebar.ensure_overtime_list_link",
 ]
 
 # Desk Notifications
@@ -219,6 +221,10 @@ doc_events = {
     "Employee": {
         "validate": "imogi_payroll.override.employee.validate",
         "on_update": "imogi_payroll.override.employee.on_update",
+    },
+    # Geofence absen per cabang: rapikan & cek format "Koordinat Cabang" (checkin_gate.py)
+    "Branch": {
+        "validate": "imogi_payroll.checkin_gate.validate_branch_location",
     },
     # HR (bukan System Manager) mengelola akun karyawan dengan batasan (user_admin.py)
     "User": {
@@ -312,6 +318,18 @@ doc_events = {
     },
     "Overtime": {
         "before_validate": "imogi_payroll.payroll.payroll_period_integration.set_payroll_period_label",
+        # Notifikasi lonceng app HRMS saat status lembur berubah (plan-hrms-mobile-ui.md)
+        "on_update": "imogi_payroll.overtime_notifications.on_state_change",
+        "on_submit": "imogi_payroll.overtime_notifications.on_state_change",
+    },
+    # Workflow cuti 2 tingkat (atasan -> HR) seperti Odoo; Cuti Menikah/Sakit langsung HR (leave_workflow.py)
+    "Leave Application": {
+        "after_insert": "imogi_payroll.leave_workflow.after_insert",
+        "on_update": "imogi_payroll.leave_workflow.on_update",
+    },
+    # Notifikasi lonceng cuti bawaan HRMS (bahasa Inggris) ditulis ulang ke bahasa Indonesia
+    "PWA Notification": {
+        "before_insert": "imogi_payroll.leave_workflow.localize_pwa_notification",
     },
     "Employee Checkin": {
         "before_insert": "imogi_payroll.checkin_gate.force_server_time",

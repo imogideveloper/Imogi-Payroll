@@ -32,10 +32,14 @@
 				<div id="${id}" class="border rounded" style="height:380px; width:100%; z-index:1"></div>
 				<div class="text-muted small" style="margin-top:6px; display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap">
 					<span>${__("Klik peta atau geser pin untuk mengisi Koordinat Cabang. Lingkaran = radius absen.")}</span>
-					<a class="ip-branch-gmaps" target="_blank" rel="noopener">${__("Buka di Google Maps")}</a>
+					<span style="display:flex; gap:12px; align-items:center">
+						<button type="button" class="btn btn-xs btn-default ip-branch-here">${__("Pakai Lokasi Saya")}</button>
+						<a class="ip-branch-gmaps" target="_blank" rel="noopener">${__("Buka di Google Maps")}</a>
+					</span>
 				</div>
 			</div>`).insertAfter(field.wrapper);
 			frm._ip_map_el = $wrap.find(`#${id}`)[0];
+			$wrap.find(".ip-branch-here").on("click", () => use_my_location(frm));
 
 			const tile = frappe.utils.map_defaults.tiles.default_tile;
 			const map = L.map(frm._ip_map_el, { scrollWheelZoom: false });
@@ -89,4 +93,35 @@
 		checkin_coordinates: update,
 		checkin_radius: update,
 	});
+
+	// Tombol "Pakai Lokasi Saya" (user 2026-12-02): isi Koordinat Cabang dari GPS perangkat yang dipakai,
+	// mis. HR yang sedang berdiri di outlet. Peta di atas ikut berpindah lewat handler checkin_coordinates.
+	frappe.ui.form.on("Branch", {
+		refresh(frm) {
+			if (!frm.fields_dict.checkin_coordinates || frm.fields_dict.checkin_coordinates.df.read_only) return;
+			frm.add_custom_button(__("Pakai Lokasi Saya"), () => use_my_location(frm));
+		},
+	});
+
+	// dipakai tombol di toolbar dan tombol di bawah peta
+	function use_my_location(frm) {
+		if (!frm.fields_dict.checkin_coordinates || frm.fields_dict.checkin_coordinates.df.read_only) return;
+		if (!navigator.geolocation) {
+			frappe.msgprint(__("Browser ini tidak mendukung lokasi."));
+			return;
+		}
+		frappe.show_alert({ message: __("Mengambil lokasi..."), indicator: "blue" });
+		navigator.geolocation.getCurrentPosition(
+			(pos) => {
+				const { latitude, longitude, accuracy } = pos.coords;
+				frm.set_value("checkin_coordinates", `${latitude.toFixed(6)}, ${longitude.toFixed(6)}`);
+				frappe.show_alert({
+					message: __("Lokasi terisi (akurasi ±{0} m). Klik Save untuk menyimpan.", [Math.round(accuracy)]),
+					indicator: accuracy > 50 ? "orange" : "green",
+				}, 7);
+			},
+			(err) => frappe.msgprint(__("Lokasi tidak bisa dibaca: {0}. Izinkan akses lokasi di browser lalu coba lagi.", [err.message])),
+			{ enableHighAccuracy: true, timeout: 15000, maximumAge: 0 }
+		);
+	}
 })();

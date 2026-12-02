@@ -413,34 +413,65 @@ no_cache: 1
                  +pad(now.getHours())+':'+pad(now.getMinutes())+':'+pad(now.getSeconds());
 
     btn.classList.add('loading');
-    btn.textContent = 'Menyimpan...';
+    btn.textContent = 'Mengambil lokasi...';
 
-    fetch(SITE_URL + '/api/resource/Employee%20Checkin', {
-      method:  'POST',
-      headers: {
-        'Content-Type':        'application/json',
-        'X-Frappe-CSRF-Token': CSRF_TOKEN
-      },
-      body: JSON.stringify({ employee: employeeId, log_type: logType, time: timeStr })
-    })
-    .then(function(r){ return r.json(); })
-    .then(function(data){
-      btn.classList.remove('loading');
-      if(data.data || data.message){
-        logs.push({ type: logType, time: pad(now.getHours())+':'+pad(now.getMinutes()) });
-        renderHistory();
+    // Geofence cabang (checkin_gate.py): kirim GPS. Bila lokasi gagal dibaca tetap dikirim
+    // tanpa koordinat; server yang memutuskan (karyawan bebas lokasi tetap bisa absen).
+    getLocation(function(coords){
+      btn.textContent = 'Menyimpan...';
+      var body = { employee: employeeId, log_type: logType, time: timeStr };
+      if(coords){ body.latitude = coords.latitude; body.longitude = coords.longitude; }
+
+      fetch(SITE_URL + '/api/resource/Employee%20Checkin', {
+        method:  'POST',
+        headers: {
+          'Content-Type':        'application/json',
+          'X-Frappe-CSRF-Token': CSRF_TOKEN
+        },
+        body: JSON.stringify(body)
+      })
+      .then(function(r){ return r.json(); })
+      .then(function(data){
+        btn.classList.remove('loading');
+        if(data.data || data.message){
+          logs.push({ type: logType, time: pad(now.getHours())+':'+pad(now.getMinutes()) });
+          renderHistory();
+          updateStatus();
+          showToast(logType === 'IN' ? '✓ Check-in berhasil!' : '✓ Check-out berhasil!');
+        } else {
+          updateStatus();
+          showToast(serverMessage(data) || 'Gagal menyimpan. Coba lagi.');
+        }
+      })
+      .catch(function(){
+        btn.classList.remove('loading');
         updateStatus();
-        showToast(logType === 'IN' ? '✓ Check-in berhasil!' : '✓ Check-out berhasil!');
-      } else {
-        updateStatus();
-        showToast('Gagal menyimpan. Coba lagi.');
-      }
-    })
-    .catch(function(){
-      btn.classList.remove('loading');
-      updateStatus();
-      showToast('Koneksi gagal. Coba lagi.');
+        showToast('Koneksi gagal. Coba lagi.');
+      });
     });
+  }
+
+  function getLocation(done){
+    if(!navigator.geolocation){ done(null); return; }
+    navigator.geolocation.getCurrentPosition(
+      function(pos){ done(pos.coords); },
+      function(){ done(null); },
+      { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 }
+    );
+  }
+
+  // Pesan error dari server (frappe.throw) supaya karyawan tahu alasannya, mis. di luar radius
+  function serverMessage(data){
+    try {
+      var msgs = JSON.parse(data._server_messages || '[]');
+      if(msgs.length){
+        var m = JSON.parse(msgs[0]).message || '';
+        var div = document.createElement('div');
+        div.innerHTML = m;
+        return div.textContent;
+      }
+    } catch(e){}
+    return data.exception ? String(data.exception).split(': ').slice(1).join(': ') : '';
   }
 
   // Langsung load setelah DOM siap, session sudah di-embed server-side

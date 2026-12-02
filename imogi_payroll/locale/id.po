@@ -1,0 +1,1090 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+
+msgid "Absent"
+msgstr "Tidak hadir"
+
+msgid "Actions"
+msgstr "Aksi"
+
+msgid "Add Expense"
+msgstr "Tambah biaya"
+
+msgid "Add Tax"
+msgstr "Tambah pajak"
+
+msgid "Advance Amount"
+msgstr "Jumlah uang muka"
+
+msgid "An error occurred while attempting to log out!"
+msgstr "Terjadi kesalahan saat keluar."
+
+msgid "Apply Filters"
+msgstr "Terapkan filter"
+
+msgid "Approval Status"
+msgstr "Status persetujuan"
+
+msgid "Approval"
+msgstr "Persetujuan"
+
+msgid "Approve"
+msgstr "Setujui"
+
+msgid "Approved"
+msgstr "Disetujui"
+
+msgid "Are you sure you want to delete the attachment"
+msgstr "Yakin ingin menghapus lampiran ini"
+
+msgid "Are you sure you want to delete the {0}"
+msgstr "Yakin ingin menghapus {0} ini"
+
+msgid "Attachments"
+msgstr "Lampiran"
+
+msgid "Attendance Calendar"
+msgstr "Kalender absensi"
+
+msgid "Attendance"
+msgstr "Absensi"
+
+msgid "Back to Login"
+msgstr "Kembali ke login"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+msgid "Change Password"
+msgstr "Ganti kata sandi"
+
+msgid "Check In"
+msgstr "Absen masuk"
+
+msgid "Check Out"
+msgstr "Absen pulang"
+
+msgid "Check-in"
+msgstr "Masuk"
+
+msgid "Check-out"
+msgstr "Pulang"
+
+msgid "Claim an Expense"
+msgstr "Klaim biaya"
+
+msgid "Claimed"
+msgstr "Diklaim"
+
+msgid "Clear All"
+msgstr "Hapus semua"
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Company Information"
+msgstr "Informasi perusahaan"
+
+msgid "Confirm {0}"
+msgstr "Konfirmasi {0}"
+
+msgid "Confirm"
+msgstr "Konfirmasi"
+
+msgid "Contact Information"
+msgstr "Informasi kontak"
+
+msgid "Delete Attachment"
+msgstr "Hapus lampiran"
+
+msgid "Delete {0}"
+msgstr "Hapus {0}"
+
+msgid "Delete"
+msgstr "Hapus"
+
+msgid "Department"
+msgstr "Departemen"
+
+msgid "Disabling Push Notifications..."
+msgstr "Mematikan notifikasi..."
+
+msgid "Dismiss"
+msgstr "Tutup"
+
+msgid "Document {0} successfully!"
+msgstr "Dokumen berhasil di{0}."
+
+msgid "Download Failed"
+msgstr "Unduhan gagal"
+
+msgid "Download PDF"
+msgstr "Unduh PDF"
+
+msgid "Draft"
+msgstr "Draf"
+
+msgid "Edit Expense Item"
+msgstr "Ubah item biaya"
+
+msgid "Edit Expense Tax"
+msgstr "Ubah pajak biaya"
+
+msgid "Employee Advance Balance"
+msgstr "Saldo uang muka"
+
+msgid "Employee Details"
+msgstr "Detail karyawan"
+
+msgid "Employee"
+msgstr "Karyawan"
+
+msgid "Enabling Push Notifications..."
+msgstr "Menyalakan notifikasi..."
+
+msgid "End Date cannot be before Start Date"
+msgstr "Tanggal selesai tidak boleh sebelum tanggal mulai"
+
+msgid "End Date"
+msgstr "Tanggal selesai"
+
+msgid "Enter your email address and we'll send you a link to reset your password."
+msgstr "Masukkan email Anda, kami akan mengirim tautan untuk mengatur ulang kata sandi."
+
+msgid "Error creating {0}"
+msgstr "Gagal membuat {0}"
+
+msgid "Error deleting {0}"
+msgstr "Gagal menghapus {0}"
+
+msgid "Error downloading PDF"
+msgstr "Gagal mengunduh PDF"
+
+msgid "Error updating {0}"
+msgstr "Gagal memperbarui {0}"
+
+msgid "Error"
+msgstr "Kesalahan"
+
+msgid "Expense Claim Summary"
+msgstr "Ringkasan klaim biaya"
+
+msgid "Expense Item"
+msgstr "Item biaya"
+
+msgid "Expense Tax"
+msgstr "Pajak biaya"
+
+msgid "Expenses"
+msgstr "Biaya"
+
+msgid "Failed to download PDF"
+msgstr "Gagal mengunduh PDF"
+
+msgid "Failed to send reset link"
+msgstr "Gagal mengirim tautan"
+
+msgid "Failed to update password"
+msgstr "Gagal mengubah kata sandi"
+
+msgid "File Preview"
+msgstr "Pratinjau file"
+
+msgid "Filters"
+msgstr "Filter"
+
+msgid "Friday"
+msgstr "Jumat"
+
+msgid "From Date"
+msgstr "Dari tanggal"
+
+msgid "Geolocation is not supported by your current browser"
+msgstr "Browser Anda tidak mendukung lokasi"
+
+msgid "Get the app on your device for easy access & a better experience!"
+msgstr "Pasang aplikasi di perangkat Anda agar lebih mudah diakses."
+
+msgid "Get the app on your iPhone for easy access & a better experience"
+msgstr "Pasang aplikasi di iPhone Anda agar lebih mudah diakses."
+
+msgid "Go to Reset Password page"
+msgstr "Ke halaman atur ulang kata sandi"
+
+msgid "Gross Pay"
+msgstr "Gaji bruto"
+
+msgid "Half Day"
+msgstr "Setengah hari"
+
+msgid "Holiday List"
+msgstr "Daftar hari libur"
+
+msgid "Home"
+msgstr "Beranda"
+
+msgid "Install HRXpert"
+msgstr "Pasang HRXpert"
+
+msgid "Install"
+msgstr "Pasang"
+
+msgid "Last {0} was at {1}"
+msgstr "{0} terakhir pukul {1}"
+
+msgid "Latitude: {0}°"
+msgstr "Lintang: {0}°"
+
+msgid "Leave Balance"
+msgstr "Sisa cuti"
+
+msgid "Leave Type"
+msgstr "Jenis cuti"
+
+msgid "Leaves"
+msgstr "Cuti"
+
+msgid "Locating..."
+msgstr "Mencari lokasi..."
+
+msgid "Log Out"
+msgstr "Keluar"
+
+msgid "Log Type"
+msgstr "Jenis absen"
+
+msgid "Log Type: {0}"
+msgstr "Jenis absen: {0}"
+
+msgid "Login"
+msgstr "Masuk"
+
+msgid "Longitude: {0}°"
+msgstr "Bujur: {0}°"
+
+msgid "Mark all as read"
+msgstr "Tandai semua dibaca"
+
+msgid "Monday"
+msgstr "Senin"
+
+msgid "My Advances"
+msgstr "Uang muka saya"
+
+msgid "My Claims"
+msgstr "Klaim saya"
+
+msgid "My Leaves"
+msgstr "Cuti saya"
+
+msgid "My Requests"
+msgstr "Pengajuan saya"
+
+msgid "New Expense Item"
+msgstr "Item biaya baru"
+
+msgid "New Expense Tax"
+msgstr "Pajak biaya baru"
+
+msgid "New passwords do not match"
+msgstr "Kata sandi baru tidak sama"
+
+msgid "New"
+msgstr "Baru"
+
+msgid "No login methods are available. Please contact your administrator."
+msgstr "Tidak ada metode login. Hubungi administrator."
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "Notifications"
+msgstr "Notifikasi"
+
+msgid "OTP Verification"
+msgstr "Verifikasi OTP"
+
+msgid "On Leave"
+msgstr "Cuti"
+
+msgid "Open"
+msgstr "Terbuka"
+
+msgid "Paid Amount"
+msgstr "Jumlah dibayar"
+
+msgid "Paid"
+msgstr "Dibayar"
+
+msgid "Partially Paid"
+msgstr "Dibayar sebagian"
+
+msgid "Partly Claimed and Returned"
+msgstr "Sebagian diklaim dan dikembalikan"
+
+msgid "Password reset link has been sent to your email."
+msgstr "Tautan atur ulang kata sandi sudah dikirim ke email Anda."
+
+msgid "Password"
+msgstr "Kata sandi"
+
+msgid "Pending"
+msgstr "Menunggu"
+
+msgid "Permanently cancel {0}"
+msgstr "Batalkan {0} secara permanen"
+
+msgid "Permanently submit {0}"
+msgstr "Kirim {0} secara permanen"
+
+msgid "Please enter a valid email address"
+msgstr "Masukkan email yang valid"
+
+msgid "Please enter your email address"
+msgstr "Masukkan email Anda"
+
+msgid "Please fill all fields"
+msgstr "Isi semua kolom"
+
+msgid "Posting Date"
+msgstr "Tanggal posting"
+
+msgid "Present"
+msgstr "Hadir"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Push Notification permission denied"
+msgstr "Izin notifikasi ditolak"
+
+msgid "Push notifications disabled"
+msgstr "Notifikasi dimatikan"
+
+msgid "Push notifications have been disabled on your site"
+msgstr "Notifikasi dimatikan di situs ini"
+
+msgid "Quick Links"
+msgstr "Menu cepat"
+
+msgid "Recent Attendance Requests"
+msgstr "Koreksi absen terbaru"
+
+msgid "Recent Expenses"
+msgstr "Biaya terbaru"
+
+msgid "Recent Shift Requests"
+msgstr "Pengajuan shift terbaru"
+
+msgid "Reject"
+msgstr "Tolak"
+
+msgid "Rejected"
+msgstr "Ditolak"
+
+msgid "Rejection"
+msgstr "Penolakan"
+
+msgid "Request Attendance"
+msgstr "Koreksi absen"
+
+msgid "Request Leave"
+msgstr "Ajukan cuti"
+
+msgid "Request a Leave"
+msgstr "Ajukan cuti"
+
+msgid "Request a Shift"
+msgstr "Ajukan shift"
+
+msgid "Request an Advance"
+msgstr "Ajukan uang muka"
+
+msgid "Reset Password"
+msgstr "Atur ulang kata sandi"
+
+msgid "Returned"
+msgstr "Dikembalikan"
+
+msgid "Salary Information"
+msgstr "Informasi gaji"
+
+msgid "Salary"
+msgstr "Gaji"
+
+msgid "Sanctioned"
+msgstr "Disetujui"
+
+msgid "Saturday"
+msgstr "Sabtu"
+
+msgid "Send Reset Link"
+msgstr "Kirim tautan"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Settle against Advances"
+msgstr "Potong dari uang muka"
+
+msgid "Shift Type"
+msgstr "Jenis shift"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Start Date"
+msgstr "Tanggal mulai"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Submit"
+msgstr "Kirim"
+
+msgid "Success"
+msgstr "Berhasil"
+
+msgid "Sunday"
+msgstr "Minggu"
+
+msgid "Tap"
+msgstr "Ketuk"
+
+msgid "Taxes & Charges"
+msgstr "Pajak dan biaya"
+
+msgid "Team Advances"
+msgstr "Uang muka tim"
+
+msgid "Team Claims"
+msgstr "Klaim tim"
+
+msgid "Team Leaves"
+msgstr "Cuti tim"
+
+msgid "Team Requests"
+msgstr "Pengajuan tim"
+
+msgid "Thursday"
+msgstr "Kamis"
+
+msgid "To Date cannot be before From Date"
+msgstr "Sampai tanggal tidak boleh sebelum dari tanggal"
+
+msgid "To Date"
+msgstr "Sampai tanggal"
+
+msgid "Total Claimed Amount"
+msgstr "Total klaim"
+
+msgid "Tuesday"
+msgstr "Selasa"
+
+msgid "Unable to retrieve your location"
+msgstr "Lokasi tidak dapat dibaca"
+
+msgid "Unclaimed Amount"
+msgstr "Belum diklaim"
+
+msgid "Unpaid"
+msgstr "Belum dibayar"
+
+msgid "Upcoming Holidays"
+msgstr "Libur mendatang"
+
+msgid "Upcoming Shifts"
+msgstr "Shift mendatang"
+
+msgid "Update Expense"
+msgstr "Perbarui biaya"
+
+msgid "Update Password"
+msgstr "Ubah kata sandi"
+
+msgid "Update Tax"
+msgstr "Perbarui pajak"
+
+msgid "Upload images or documents"
+msgstr "Unggah gambar atau dokumen"
+
+msgid "Uploading..."
+msgstr "Mengunggah..."
+
+msgid "Verify"
+msgstr "Verifikasi"
+
+msgid "View All"
+msgstr "Lihat semua"
+
+msgid "View Details"
+msgstr "Lihat detail"
+
+msgid "View Leave History"
+msgstr "Riwayat cuti"
+
+msgid "View List"
+msgstr "Lihat daftar"
+
+msgid "View Salary Slips"
+msgstr "Slip gaji"
+
+msgid "Wednesday"
+msgstr "Rabu"
+
+msgid "Welcome back"
+msgstr "Selamat datang kembali"
+
+msgid "Work From Home"
+msgstr "Kerja dari rumah"
+
+msgid "Year To Date"
+msgstr "Sejak awal tahun"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "Your password has been updated."
+msgstr "Kata sandi Anda sudah diubah."
+
+msgid "Your password has expired. Please reset your password to continue"
+msgstr "Kata sandi Anda kedaluwarsa. Atur ulang untuk melanjutkan"
+
+msgid "cancellation"
+msgstr "pembatalan"
+
+msgid "cancelled"
+msgstr "batalkan"
+
+msgid "field is mandatory"
+msgstr "kolom wajib diisi"
+
+msgid "fields are mandatory"
+msgstr "kolom wajib diisi"
+
+msgid "submission"
+msgstr "pengiriman"
+
+msgid "submitted"
+msgstr "kirim"
+
+msgid "{0} & {1} more"
+msgstr "{0} dan {1} lainnya"
+
+msgid "{0} Unread"
+msgstr "{0} belum dibaca"
+
+msgid "{0} balance"
+msgstr "sisa {0}"
+
+msgid "{0} created successfully!"
+msgstr "{0} berhasil dibuat"
+
+msgid "{0} deleted successfully!"
+msgstr "{0} berhasil dihapus"
+
+msgid "{0} failed!"
+msgstr "{0} gagal"
+
+msgid "{0} successful!"
+msgstr "{0} berhasil"
+
+msgid "{0} successfully!"
+msgstr "{0} berhasil"
+
+msgid "{0} updated successfully!"
+msgstr "{0} berhasil diperbarui"
+
+msgid "{0}d"
+msgstr "{0} hr"
+
+msgid "Attendance Request History"
+msgstr "Riwayat koreksi absen"
+
+msgid "Claim History"
+msgstr "Riwayat klaim"
+
+msgid "Confirm New Password"
+msgstr "Ulangi kata sandi baru"
+
+msgid "Current Password"
+msgstr "Kata sandi sekarang"
+
+msgid "Document {0} failed!"
+msgstr "Dokumen gagal di{0}"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Employee Advances"
+msgstr "Uang muka karyawan"
+
+msgid "Employee Checkin History"
+msgstr "Riwayat absen"
+
+msgid "Enable Push Notifications"
+msgstr "Nyalakan notifikasi"
+
+msgid "Enter {0}"
+msgstr "Isi {0}"
+
+msgid "Expense Claims"
+msgstr "Klaim biaya"
+
+msgid "Go to Login"
+msgstr "Ke halaman login"
+
+msgid "Leave History"
+msgstr "Riwayat cuti"
+
+msgid "Leaves & Holidays"
+msgstr "Cuti dan libur"
+
+msgid "Load more"
+msgstr "Muat lagi"
+
+msgid "Login Failed"
+msgstr "Login gagal"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "New Password"
+msgstr "Kata sandi baru"
+
+msgid "New {0}"
+msgstr "{0} baru"
+
+msgid "No active employee found associated with the email ID {0}. Try logging in with your employee email ID or contact your HR manager for access."
+msgstr "Tidak ada karyawan aktif dengan email {0}. Masuk dengan email karyawan Anda atau hubungi HR."
+
+msgid "No advances found"
+msgstr "Belum ada uang muka"
+
+msgid "No expenses added"
+msgstr "Belum ada biaya"
+
+msgid "No salary slips found"
+msgstr "Belum ada slip gaji"
+
+msgid "No taxes added"
+msgstr "Belum ada pajak"
+
+msgid "No {0} added"
+msgstr "Belum ada {0}"
+
+msgid "No {0} found"
+msgstr "{0} tidak ditemukan"
+
+msgid "OTP Code"
+msgstr "Kode OTP"
+
+msgid "Payroll Period"
+msgstr "Periode gaji"
+
+msgid "Recent Leaves"
+msgstr "Cuti terbaru"
+
+msgid "Reload"
+msgstr "Muat ulang"
+
+msgid "Salary Slips"
+msgstr "Slip gaji"
+
+msgid "Select Payroll Period"
+msgstr "Pilih periode gaji"
+
+msgid "Select {0}"
+msgstr "Pilih {0}"
+
+msgid "Shift Assignment History"
+msgstr "Riwayat penugasan shift"
+
+msgid "Shift Request History"
+msgstr "Riwayat pengajuan shift"
+
+msgid "You have no advances"
+msgstr "Anda belum punya uang muka"
+
+msgid "You have no leaves allocated"
+msgstr "Anda belum punya jatah cuti"
+
+msgid "You have no notifications"
+msgstr "Belum ada notifikasi"
+
+msgid "You have no requests"
+msgstr "Belum ada pengajuan"
+
+msgid "You have no upcoming holidays"
+msgstr "Tidak ada libur mendatang"
+
+msgid "You have no upcoming shifts"
+msgstr "Tidak ada shift mendatang"
+
+msgid "and then \"Add to Home Screen\""
+msgstr "lalu \"Tambahkan ke Layar Utama\""
+
+msgid "Leave Application"
+msgstr "Pengajuan cuti"
+
+msgid "Attendance Request"
+msgstr "Koreksi absen"
+
+msgid "Employee Checkin"
+msgstr "Absen karyawan"
+
+msgid "Salary Slip"
+msgstr "Slip gaji"
+
+msgid "Shift Request"
+msgstr "Pengajuan shift"
+
+msgid "Shift Assignment"
+msgstr "Penugasan shift"
+
+msgid "Expense Claim"
+msgstr "Klaim biaya"
+
+msgid "Employee Advance"
+msgstr "Uang muka karyawan"
+
+msgid "Half Day Date"
+msgstr "Tanggal setengah hari"
+
+msgid "Reason"
+msgstr "Alasan"
+
+msgid "Explanation"
+msgstr "Keterangan"
+
+msgid "Leave Approver"
+msgstr "Penyetuju cuti"
+
+msgid "Total Leave Days"
+msgstr "Total hari cuti"
+
+msgid "Description"
+msgstr "Keterangan"
+
+msgid "Posting date"
+msgstr "Tanggal posting"
+
+msgid "Company"
+msgstr "Perusahaan"
+
+msgid "Employee Name"
+msgstr "Nama karyawan"
+
+msgid "Include Holidays"
+msgstr "Termasuk hari libur"
+
+msgid "Leave Balance Before Application"
+msgstr "Sisa cuti sebelum pengajuan"
+
+msgid "Follow via Email"
+msgstr "Ikuti lewat email"
+
+msgid "Good morning"
+msgstr "Selamat pagi"
+
+msgid "Good day"
+msgstr "Selamat siang"
+
+msgid "Good afternoon"
+msgstr "Selamat sore"
+
+msgid "Good evening"
+msgstr "Selamat malam"
+
+msgid "Schedule {0} – {1}"
+msgstr "Jadwal {0} – {1}"
+
+msgid "In"
+msgstr "Masuk"
+
+msgid "Out"
+msgstr "Pulang"
+
+msgid "Late"
+msgstr "Terlambat"
+
+msgid "On time"
+msgstr "Tepat waktu"
+
+msgid "Overtime"
+msgstr "Lembur"
+
+msgid "Leave"
+msgstr "Cuti"
+
+msgid "Attendance correction"
+msgstr "Koreksi absen"
+
+msgid "Salary slip"
+msgstr "Slip gaji"
+
+msgid "Leave balance"
+msgstr "Sisa cuti"
+
+msgid "{0} days"
+msgstr "{0} hari"
+
+msgid "Overtime this period"
+msgstr "Lembur masa ini"
+
+msgid "{0} hours"
+msgstr "{0} jam"
+
+msgid "Language"
+msgstr "Bahasa"
+
+msgid "Language changed. Reloading..."
+msgstr "Bahasa diganti. Memuat ulang..."
+
+msgid "My Overtime"
+msgstr "Lembur saya"
+
+msgid "Request Overtime"
+msgstr "Ajukan lembur"
+
+msgid "Overtime Date"
+msgstr "Tanggal lembur"
+
+msgid "Session 1"
+msgstr "Sesi 1"
+
+msgid "Session 2 (optional)"
+msgstr "Sesi 2 (opsional)"
+
+msgid "Start"
+msgstr "Mulai"
+
+msgid "End"
+msgstr "Selesai"
+
+msgid "Note"
+msgstr "Keterangan"
+
+msgid "Overtime submitted for approval"
+msgstr "Lembur diajukan, menunggu persetujuan"
+
+msgid "Your supervisor has no account yet, so HR will approve this request."
+msgstr "Atasan Anda belum punya akun, jadi HR yang akan menyetujui."
+
+msgid "Fill in the start and end time of session 1"
+msgstr "Isi jam mulai dan selesai sesi 1"
+
+msgid "No overtime yet"
+msgstr "Belum ada lembur"
+
+msgid "Overtime you submit will appear here."
+msgstr "Lembur yang Anda ajukan akan tampil di sini."
+
+msgid "Period {0} – {1}"
+msgstr "Masa {0} – {1}"
+
+msgid "Workday"
+msgstr "Hari kerja"
+
+msgid "Offday (5)"
+msgstr "Hari libur"
+
+msgid "Offday (6)"
+msgstr "Hari libur"
+
+msgid "Holiday (5)"
+msgstr "Libur nasional"
+
+msgid "Public Holiday (6)"
+msgstr "Libur nasional"
+
+msgid "Pending Atasan"
+msgstr "Menunggu atasan"
+
+msgid "Pending HR"
+msgstr "Menunggu HR"
+
+msgid "Today"
+msgstr "Hari ini"
+
+msgid "yesterday"
+msgstr "kemarin"
+
+msgid "{0} on {1}"
+msgstr "{0}, {1}"
+
+msgid "This account isn't registered as an employee"
+msgstr "Akun ini belum terdaftar sebagai karyawan"
+
+msgid "Signed in as"
+msgstr "Masuk sebagai"
+
+msgid "This week's attendance"
+msgstr "Absensi minggu ini"
+
+msgid "{0} present"
+msgstr "{0} hadir"
+
+msgid "{0} late"
+msgstr "{0} terlambat"
+
+msgid "{0} absent"
+msgstr "{0} tidak hadir"
+
+msgid "this period"
+msgstr "masa ini"
+
+msgid "Off"
+msgstr "Libur"
+
+msgid "Latest salary slip"
+msgstr "Slip gaji terakhir"
+
+msgid "Hide amount"
+msgstr "Sembunyikan nominal"
+
+msgid "Show amount"
+msgstr "Tampilkan nominal"
+
+msgid "Take home pay"
+msgstr "Gaji diterima"
+
+msgid "Next holiday"
+msgstr "Libur berikutnya"
+
+msgid "in {0} days"
+msgstr "{0} hari lagi"
+
+msgid "No leave allocated yet"
+msgstr "Belum ada jatah cuti"
+
+msgid "Total income"
+msgstr "Total pendapatan"
+
+msgid "Total deductions"
+msgstr "Total potongan"
+
+msgid "Branch"
+msgstr "Cabang"
+
+msgid "Designation"
+msgstr "Jabatan"
+
+msgid "Paid days"
+msgstr "Hari dibayar"
+
+msgid "{0} of {1} days"
+msgstr "{0} dari {1} hari"
+
+msgid "Income"
+msgstr "Pendapatan"
+
+msgid "Deductions"
+msgstr "Potongan"
+
+msgid "Paid by company"
+msgstr "Ditanggung perusahaan"
+
+msgid "Previous month"
+msgstr "Bulan sebelumnya"
+
+msgid "Next month"
+msgstr "Bulan berikutnya"
+
+msgid "Check-in history"
+msgstr "Riwayat absen"
+
+msgid "No check-ins this month"
+msgstr "Belum ada absen bulan ini"
+
+msgid "Team overtime"
+msgstr "Lembur tim"
+
+msgid "{0} waiting"
+msgstr "{0} menunggu"
+
+msgid "Reject overtime for {0}?"
+msgstr "Tolak lembur {0}?"
+
+msgid "Show less"
+msgstr "Tampilkan lebih sedikit"
+
+msgid "Show all ({0})"
+msgstr "Tampilkan semua ({0})"
+
+msgid "Total {0} hours"
+msgstr "Total {0} jam"
+
+msgid "Dates & Reason"
+msgstr "Tanggal dan alasan"
+
+msgid "Leave Approver Name"
+msgstr "Nama penyetuju cuti"
+
+msgid "On Duty"
+msgstr "Dinas luar"
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "Series"
+msgstr "Seri"
+
+msgid "What work was done during overtime?"
+msgstr "Pekerjaan apa yang dikerjakan saat lembur?"
+
+msgid "Fill in the overtime note"
+msgstr "Isi keterangan lembur"
+
+msgid "Attendance for today is complete"
+msgstr "Absen hari ini sudah lengkap"
+
+msgid "Example: 17.00 – 20.00 after work hours"
+msgstr "Contoh: 17.00 – 20.00 setelah jam kerja"
+
+msgid "Fill in only if overtime is split, for example separated by a break"
+msgstr "Isi hanya jika lembur terpisah, misalnya dipotong istirahat"
+
+msgid "Overtime rejected"
+msgstr "Lembur ditolak"
+
+msgid "Overtime approved"
+msgstr "Lembur disetujui"
+
+msgid "BPJS contributions paid by the company, not deducted from your salary."
+msgstr "Iuran BPJS yang dibayar perusahaan, tidak memotong gaji Anda."
+
+msgid "Log in with your employee email, or ask HR to link this account to your employee record."
+msgstr "Masuk dengan email karyawan Anda, atau minta HR menghubungkan akun ini ke data karyawan Anda."
+
+msgid "Check-in location for branch {0} is not set yet. Contact HR."
+msgstr "Lokasi absen cabang {0} belum diatur. Hubungi HR."
+
+msgid "Checking your distance to {0}..."
+msgstr "Mengecek jarak Anda ke {0}..."
+
+msgid "You are {0} m from {1}. Check-in is only allowed within {2} m."
+msgstr "Anda berada {0} m dari {1}. Absen hanya bisa dalam radius {2} m."
+
+msgid "You are {0} m from {1}, within the check-in area."
+msgstr "Anda berada {0} m dari {1}, di dalam area absen."
+
+msgid "Needs your approval"
+msgstr "Perlu persetujuan Anda"
+
+msgid "Leave approved"
+msgstr "Cuti disetujui"
+
+msgid "Leave rejected"
+msgstr "Cuti ditolak"
+
+msgid "Reject this leave application?"
+msgstr "Tolak pengajuan cuti ini?"
+
+msgid "Leave approved, forwarded to HR"
+msgstr "Cuti disetujui, diteruskan ke HR"
