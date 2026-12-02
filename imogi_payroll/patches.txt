@@ -28,3 +28,4 @@ imogi_payroll.patches.lembur_pindah_ke_settings
 imogi_payroll.patches.overtime_estimasi_nilai
 imogi_payroll.patches.additional_multiple_salary_isi_type
 imogi_payroll.patches.isi_payroll_period_label
+imogi_payroll.patches.branch_lokasi_absen_fields
