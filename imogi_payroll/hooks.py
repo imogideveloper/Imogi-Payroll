@@ -47,6 +47,8 @@ app_include_js = [
 doctype_js = {
     "Payroll Annual History": "public/js/imogi_payroll_annual_history.js",
     "Employee": "public/js/imogi_payroll_employee_form.js",
+    # peta Lokasi Absen (titik + radius) di form Branch
+    "Branch": "public/js/imogi_payroll_branch.js",
     "Imogi Payroll Settings": "public/js/imogi_payroll_form_layout.js",
     "Salary Slip": [
         "public/js/imogi_payroll_form_layout.js",
